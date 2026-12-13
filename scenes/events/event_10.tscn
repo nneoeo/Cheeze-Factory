@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://b6gt15kaln3m6"]
+
+[ext_resource type="Texture2D" uid="uid://doy1tp6xu6ec4" path="res://sprites/events/event_10.png" id="1_vkf1e"]
+
+[node name="Event10" type="Node2D" unique_id=515315014]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1811632865]
+texture = ExtResource("1_vkf1e")
+
+[node name="Label2" type="Label" parent="." unique_id=1270552838]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -208.0
+offset_top = -48.0
+offset_right = -110.0
+offset_bottom = 49.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_font_sizes/font_size = 12
+text = "you have solved world hunger and ended all wars with your cheezes. people love and worship you."
+horizontal_alignment = 1
+autowrap_mode = 2
+autowrap_trim_flags = 64
+
+[node name="Panel" type="Panel" parent="Label2" unique_id=1776996835]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

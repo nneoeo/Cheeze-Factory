@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bo0r0donwgobp"]
+
+[ext_resource type="Script" uid="uid://bwlwbwg13wf41" path="res://scripts/cheese.gd" id="1_kvjqq"]
+[ext_resource type="Texture2D" uid="uid://cw1klinyud1bb" path="res://sprites/objects/cheese.png" id="2_vrcb1"]
+[ext_resource type="Texture2D" uid="uid://cvy0sbiex10iw" path="res://sprites/objects/box.png" id="3_rctj2"]
+[ext_resource type="Texture2D" uid="uid://dt5564h76tdhw" path="res://sprites/objects/tape.png" id="4_j3bnw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cieyp"]
+radius = 31.06445
+
+[node name="Cheese" type="Area2D" unique_id=856055417]
+script = ExtResource("1_kvjqq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1114235652]
+shape = SubResource("CircleShape2D_cieyp")
+
+[node name="Cheese" type="Sprite2D" parent="." unique_id=2076969618]
+unique_name_in_owner = true
+texture = ExtResource("2_vrcb1")
+
+[node name="Package" type="Sprite2D" parent="." unique_id=650576797]
+unique_name_in_owner = true
+visible = false
+texture = ExtResource("3_rctj2")
+
+[node name="Tape" type="Sprite2D" parent="." unique_id=2000839189]
+unique_name_in_owner = true
+visible = false
+texture = ExtResource("4_j3bnw")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

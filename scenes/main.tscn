@@ -1,0 +1,274 @@
+[gd_scene format=3 uid="uid://bn1gwm44rilbq"]
+
+[ext_resource type="Script" uid="uid://dievrhdipqmgd" path="res://scripts/tape_dispenser.gd" id="1_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://cvy0sbiex10iw" path="res://sprites/objects/box.png" id="1_jyhfs"]
+[ext_resource type="Script" uid="uid://01nx1ei38lt8" path="res://scripts/main.gd" id="1_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://cjo3gt42yiw6l" path="res://sprites/background_1.png" id="2_eb6dy"]
+[ext_resource type="Script" uid="uid://cejm0ms1in1hr" path="res://scripts/box.gd" id="3_jyhfs"]
+[ext_resource type="Script" uid="uid://bylx5xfiix7mn" path="res://scripts/duplicators.gd" id="3_muem4"]
+[ext_resource type="Texture2D" uid="uid://b8or2u1clm5g0" path="res://sprites/table_top.png" id="3_trceg"]
+[ext_resource type="Texture2D" uid="uid://b0m6hx3fvbupc" path="res://sprites/plate_left.png" id="4_a8y0u"]
+[ext_resource type="Texture2D" uid="uid://bisosbc6alhjw" path="res://sprites/objects/duplication_machine.png" id="4_dp3eg"]
+[ext_resource type="Texture2D" uid="uid://br7u1y58brwdw" path="res://sprites/objects/tape_dispenser.png" id="4_o6xl0"]
+[ext_resource type="Script" uid="uid://2obr615vnecw" path="res://scripts/plate.gd" id="4_trceg"]
+[ext_resource type="Texture2D" uid="uid://c3t2wafn7ia4v" path="res://sprites/plate_right.png" id="5_jkv2x"]
+[ext_resource type="PackedScene" uid="uid://bo0r0donwgobp" path="res://scenes/cheese.tscn" id="6_tipki"]
+[ext_resource type="Texture2D" uid="uid://d3o360iuep3vd" path="res://sprites/table_bottom.png" id="8_jbj1t"]
+[ext_resource type="Script" uid="uid://dy7p0pcwn21hm" path="res://scripts/deletion_area.gd" id="8_tipki"]
+[ext_resource type="Texture2D" uid="uid://wjygyspxjghk" path="res://sprites/objects/tablet.png" id="14_jkv2x"]
+[ext_resource type="Script" uid="uid://dqacu5evk28j" path="res://scripts/tablet.gd" id="15_jbj1t"]
+[ext_resource type="Texture2D" uid="uid://b567wwr5gn07s" path="res://sprites/apps.png" id="18_0ld40"]
+[ext_resource type="Texture2D" uid="uid://mdgkuny4qrvc" path="res://sprites/notification.png" id="18_dp3eg"]
+[ext_resource type="AudioStream" uid="uid://csoaeru4mlv3g" path="res://sfx/CheezeFactoryTheme.mp3" id="20_gqmmt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_iripg"]
+radius = 31.016125
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_txdfu"]
+radius = 31.016125
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iripg"]
+size = Vector2(546, 78)
+
+[node name="Main" type="Node2D" unique_id=551404432]
+script = ExtResource("1_o6xl0")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1790524540]
+texture = ExtResource("2_eb6dy")
+centered = false
+
+[node name="Duplicators" type="Node2D" parent="." unique_id=2077283758]
+script = ExtResource("3_muem4")
+
+[node name="Duplicator1" type="Sprite2D" parent="Duplicators" unique_id=173310842]
+unique_name_in_owner = true
+visible = false
+position = Vector2(438, 174)
+texture = ExtResource("4_dp3eg")
+
+[node name="Duplicator2" type="Sprite2D" parent="Duplicators" unique_id=1009351945]
+unique_name_in_owner = true
+visible = false
+position = Vector2(372, 174)
+texture = ExtResource("4_dp3eg")
+
+[node name="Duplicator3" type="Sprite2D" parent="Duplicators" unique_id=1710885254]
+unique_name_in_owner = true
+visible = false
+position = Vector2(306, 174)
+texture = ExtResource("4_dp3eg")
+
+[node name="Duplicator4" type="Sprite2D" parent="Duplicators" unique_id=287206978]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 174)
+texture = ExtResource("4_dp3eg")
+
+[node name="Duplicator5" type="Sprite2D" parent="Duplicators" unique_id=48836349]
+unique_name_in_owner = true
+visible = false
+position = Vector2(174, 174)
+texture = ExtResource("4_dp3eg")
+
+[node name="Duplicator6" type="Sprite2D" parent="Duplicators" unique_id=1869923620]
+unique_name_in_owner = true
+visible = false
+position = Vector2(108, 174)
+texture = ExtResource("4_dp3eg")
+
+[node name="Duplicator7" type="Sprite2D" parent="Duplicators" unique_id=89991238]
+unique_name_in_owner = true
+visible = false
+position = Vector2(42, 174)
+texture = ExtResource("4_dp3eg")
+
+[node name="TableTop" type="Sprite2D" parent="." unique_id=223765288]
+texture = ExtResource("3_trceg")
+centered = false
+
+[node name="TableBottom" type="Sprite2D" parent="." unique_id=670022027]
+texture = ExtResource("8_jbj1t")
+centered = false
+
+[node name="Plate" type="Node2D" parent="." unique_id=37024929]
+script = ExtResource("4_trceg")
+
+[node name="PlateL" type="Sprite2D" parent="Plate" unique_id=2032904889]
+unique_name_in_owner = true
+texture = ExtResource("4_a8y0u")
+centered = false
+
+[node name="PlateR" type="Sprite2D" parent="Plate" unique_id=2135222099]
+unique_name_in_owner = true
+texture = ExtResource("5_jkv2x")
+centered = false
+
+[node name="Cheese" parent="." unique_id=856055417 instance=ExtResource("6_tipki")]
+position = Vector2(240, 203)
+
+[node name="TapeDispenser" type="Area2D" parent="." unique_id=2082746963]
+z_index = 1
+position = Vector2(78, 217)
+script = ExtResource("1_0wfyh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TapeDispenser" unique_id=1904772614]
+shape = SubResource("CircleShape2D_iripg")
+
+[node name="Sprite2D" type="Sprite2D" parent="TapeDispenser" unique_id=816203979]
+texture = ExtResource("4_o6xl0")
+
+[node name="Button" type="Button" parent="TapeDispenser/Sprite2D" unique_id=1942259682]
+self_modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -32.0
+offset_top = -32.0
+offset_right = -32.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Box" type="Area2D" parent="." unique_id=267126194]
+z_index = 1
+position = Vector2(407, 217)
+script = ExtResource("3_jyhfs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Box" unique_id=1217199155]
+shape = SubResource("CircleShape2D_txdfu")
+
+[node name="Sprite2D" type="Sprite2D" parent="Box" unique_id=284564131]
+texture = ExtResource("1_jyhfs")
+
+[node name="Button" type="Button" parent="Box/Sprite2D" unique_id=1351379541]
+self_modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -32.0
+offset_top = -32.0
+offset_right = -32.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DeletionArea" type="Area2D" parent="." unique_id=699535799]
+position = Vector2(240, 430)
+script = ExtResource("8_tipki")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DeletionArea" unique_id=180539184]
+shape = SubResource("RectangleShape2D_iripg")
+
+[node name="CheeseCounter" type="Label" parent="." unique_id=148387644]
+unique_name_in_owner = true
+offset_left = 41.0
+offset_top = 15.0
+offset_right = 231.0
+offset_bottom = 70.0
+theme_override_font_sizes/font_size = 32
+text = "CHEEZES: 0"
+
+[node name="Tablet" type="Sprite2D" parent="." unique_id=691996152]
+z_index = 2
+position = Vector2(240, 500)
+texture = ExtResource("14_jkv2x")
+script = ExtResource("15_jbj1t")
+
+[node name="Sprite2D" type="Sprite2D" parent="Tablet" unique_id=53440748]
+texture = ExtResource("18_0ld40")
+
+[node name="Button" type="Button" parent="Tablet" unique_id=2084951947]
+unique_name_in_owner = true
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -176.0
+offset_top = -192.0
+offset_right = -15.0
+offset_bottom = -161.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 12
+text = "Buy Multiplier: 10 Cheezes"
+
+[node name="TimerToggle" type="Button" parent="Tablet" unique_id=1144131123]
+unique_name_in_owner = true
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -152.5
+offset_top = -151.5
+offset_right = -37.5
+offset_bottom = -124.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 13
+text = "Auto Package: off"
+
+[node name="CheeseApp" type="Button" parent="Tablet" unique_id=1317334472]
+self_modulate = Color(1, 1, 1, 0)
+offset_left = -88.0
+offset_top = 103.0
+offset_right = -67.0
+offset_bottom = 123.0
+
+[node name="EventApp" type="Button" parent="Tablet" unique_id=639300888]
+self_modulate = Color(1, 1, 1, 0)
+offset_left = -61.0
+offset_top = 103.0
+offset_right = -40.0
+offset_bottom = 123.0
+
+[node name="EventAppNotif" type="Label" parent="Tablet/EventApp" unique_id=916275499]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 17.0
+offset_top = -5.0
+offset_right = 26.0
+offset_bottom = 12.0
+text = "1"
+
+[node name="Events" type="Node2D" parent="Tablet" unique_id=1942237060]
+unique_name_in_owner = true
+visible = false
+z_index = 5
+
+[node name="Notification" type="Sprite2D" parent="." unique_id=1274977595]
+unique_name_in_owner = true
+visible = false
+position = Vector2(459, 22)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("18_dp3eg")
+
+[node name="Label" type="Label" parent="Notification" unique_id=341776239]
+offset_left = -58.0
+offset_top = 26.0
+offset_right = 42.0
+offset_bottom = 59.0
+theme_override_font_sizes/font_size = 24
+text = "\"press e\""
+
+[node name="Timer" type="Timer" parent="." unique_id=971521194]
+unique_name_in_owner = true
+autostart = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1410717715]
+stream = ExtResource("20_gqmmt")
+autoplay = true
+
+[connection signal="button_down" from="TapeDispenser/Sprite2D/Button" to="TapeDispenser" method="_on_button_button_down"]
+[connection signal="button_up" from="TapeDispenser/Sprite2D/Button" to="TapeDispenser" method="_on_button_button_up"]
+[connection signal="button_down" from="Box/Sprite2D/Button" to="Box" method="_on_button_button_down"]
+[connection signal="button_up" from="Box/Sprite2D/Button" to="Box" method="_on_button_button_up"]
+[connection signal="area_entered" from="DeletionArea" to="DeletionArea" method="_on_area_entered"]
+[connection signal="cheese_deleted" from="DeletionArea" to="." method="_on_deletion_area_cheese_deleted"]
+[connection signal="pressed" from="Tablet/Button" to="Duplicators" method="_on_button_pressed"]
+[connection signal="pressed" from="Tablet/TimerToggle" to="." method="_on_timer_toggle_pressed"]
+[connection signal="pressed" from="Tablet/CheeseApp" to="Tablet" method="_on_cheese_app_pressed"]
+[connection signal="pressed" from="Tablet/EventApp" to="Tablet" method="_on_event_app_pressed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dnpq07emk8d5k"]
+
+[ext_resource type="Texture2D" uid="uid://d2d5ua0wqj2ar" path="res://sprites/events/event_7.png" id="1_j7oww"]
+
+[node name="Event7" type="Node2D" unique_id=1671126147]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1334492643]
+texture = ExtResource("1_j7oww")
+
+[node name="Label2" type="Label" parent="." unique_id=980823102]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -208.0
+offset_top = -48.0
+offset_right = -110.0
+offset_bottom = 49.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_font_sizes/font_size = 12
+text = "world war three starts and you helped supply the military and the common folk with something to eat. you were rewarded with a medal of honor."
+horizontal_alignment = 1
+autowrap_mode = 2
+autowrap_trim_flags = 64
+
+[node name="Panel" type="Panel" parent="Label2" unique_id=618952583]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
